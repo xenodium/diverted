@@ -4,7 +4,7 @@
 
 Identify temporary diversions and automatically return to original point location.
 
-Let's say you want to select the current function and indent region, this leaves your point in an unintended location. You likely wanted your point in the location becore selecting the current function. Diverted helps identify those scenarios and brings point back to your intended location.
+Let's say you want to select the current function and indent region, this leaves your point in an unintended location. You likely wanted your point in the location before selecting the current function. Diverted helps identify those scenarios and brings point back to your intended location.
 
 * Before
 
@@ -16,7 +16,7 @@ Notice how point is left at the top of the screen after pressing TAB to indent r
 
 #+HTML: <img src="https://raw.githubusercontent.com/xenodium/diverted/main/demo/after.gif"/>
 
-Notice how point is left where it was prior to selecting the functoin and pressing TAB to indent region.
+Notice how point is left where it was prior to selecting the function and pressing TAB to indent region.
 
 * Setup
 
